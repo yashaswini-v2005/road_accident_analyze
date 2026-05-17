@@ -1,0 +1,21 @@
+Date,Time,Weather_Condition,Road_Condition,Severity,Latitude,Longitude,Cause
+2025-01-01,08:30:00,Clear,Dry,2,12.9716,77.5946,Overspeeding
+2025-01-02,18:45:00,Rain,Wet,3,12.2958,76.6394,Slippery Road
+2025-01-03,22:15:00,Fog,Wet,4,13.0827,80.2707,Poor Visibility
+2025-01-04,14:20:00,Clear,Dry,1,11.0168,76.9558,Distracted Driving
+2025-01-05,07:10:00,Rain,Wet,3,15.3173,75.7139,Overspeeding
+2025-01-06,19:30:00,Cloudy,Dry,2,12.9141,74.8560,Signal Violation
+2025-01-07,23:50:00,Fog,Wet,4,17.3850,78.4867,Drunk Driving
+2025-01-08,09:00:00,Clear,Dry,1,13.3392,77.1135,Careless Driving
+2025-01-09,17:40:00,Rain,Wet,3,12.9716,77.5946,Brake Failure
+2025-01-10,20:25:00,Cloudy,Dry,2,11.2588,75.7804,Overspeeding
+2025-01-11,06:50:00,Fog,Wet,4,9.9312,76.2673,Poor Visibility
+2025-01-12,13:15:00,Clear,Dry,1,12.9716,77.5946,Mobile Usage
+2025-01-13,16:30:00,Rain,Wet,3,15.3647,75.1240,Slippery Road
+2025-01-14,21:45:00,Cloudy,Dry,2,13.6288,79.4192,Signal Violation
+2025-01-15,11:05:00,Clear,Dry,1,10.8505,76.2711,Careless Driving
+2025-01-16,18:20:00,Rain,Wet,3,12.9716,77.5946,Overspeeding
+2025-01-17,23:10:00,Fog,Wet,4,17.6868,83.2185,Drunk Driving
+2025-01-18,10:40:00,Clear,Dry,1,13.0827,80.2707,Mobile Usage
+2025-01-19,15:55:00,Cloudy,Dry,2,11.0168,76.9558,Distracted Driving
+2025-01-20,07:25:00,Rain,Wet,3,12.2958,76.6394,Brake Failure
